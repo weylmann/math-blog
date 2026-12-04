@@ -45,13 +45,10 @@
 <path d='M21.2307 44.1527L37.3991 83.1868' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
 </g>
 <g transform='translate(132.557 136.734)scale(.996264)'>
-<path d='M21.2307 44.1527L115.467 83.1868' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
+<path d='M21.2307 44.1527L131.636 122.221' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
 </g>
 <g transform='translate(132.557 136.734)scale(.996264)'>
-<path d='M131.636 122.221L37.3991 83.1868' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
-</g>
-<g transform='translate(132.557 136.734)scale(.996264)'>
-<path d='M131.636 122.221L115.467 83.1868' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
+<path d='M37.3991 83.1868L131.636 122.221' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.803'/>
 </g>
 <g transform='translate(132.557 136.734)scale(.996264)'>
 <path d='M38.7435 83.1868C38.7435 82.4443 38.1416 81.8424 37.3991 81.8424S36.0547 82.4443 36.0547 83.1868S36.6566 84.5312 37.3991 84.5312S38.7435 83.9293 38.7435 83.1868Z' fill='#000000'/>
@@ -61,8 +58,8 @@
 <g transform='translate(132.557 136.734)scale(.996264)'>
 <path d='M116.812 83.1868C116.812 82.4443 116.21 81.8424 115.467 81.8424C114.725 81.8424 114.123 82.4443 114.123 83.1868S114.725 84.5312 115.467 84.5312C116.21 84.5312 116.812 83.9293 116.812 83.1868Z' fill='#000000'/>
 </g>
-<use x='251.312993' y='214.972296' xlink:href='#g0-70'/>
-<use x='257.197143' y='215.968545' xlink:href='#g1-50'/>
+<use x='251.312993' y='231.044746' xlink:href='#g0-70'/>
+<use x='257.197143' y='232.040994' xlink:href='#g1-50'/>
 <g transform='translate(132.557 136.734)scale(.996264)'>
 <path d='M77.7776 83.1868C77.7776 82.4443 77.1757 81.8424 76.4332 81.8424S75.0888 82.4443 75.0888 83.1868S75.6907 84.5312 76.4332 84.5312S77.7776 83.9293 77.7776 83.1868Z' fill='#000000'/>
 </g>

@@ -40,27 +40,27 @@
 </g>
 <use x='266.621234' y='274.970265' xlink:href='#g1-120'/>
 <use x='177.001299' y='172.051295' xlink:href='#g1-121'/>
-<g transform='translate(115.112 167.051)scale(.996264)'>
-<path d='M135.745 11.1871L61.0218 190.439' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
-</g>
-<g transform='translate(115.112 167.051)scale(.996264)'>
-<path d='M33.3154 88.0095L151.11 15.2086' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
-</g>
-<g transform='translate(115.112 167.051)scale(.996264)'>
-<path d='M33.3154 88.0095L95.038 187.879' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
-</g>
-<g transform='translate(115.112 167.051)scale(.996264)'>
-<path d='M33.3154 88.0095L84.5304 113.617' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.702625'/>
-</g>
-<use x='240.955472' y='195.926895' xlink:href='#g3-65'/>
-<use x='184.127272' y='319.713671' xlink:href='#g3-66'/>
-<use x='136.390954' y='256.034454' xlink:href='#g3-68'/>
-<use x='194.159886' y='292.261229' xlink:href='#g3-70'/>
-<use x='173.452443' y='278.484857' xlink:href='#g3-79'/>
 <use x='116.316027' y='357.151876' xlink:href='#g1-120'/>
 <use x='124.099312' y='357.151876' xlink:href='#g2-61'/>
 <use x='133.826659' y='357.151876' xlink:href='#g0-0'/>
 <use x='140.994178' y='357.151876' xlink:href='#g2-49'/>
+<g transform='translate(115.112 167.051)scale(.996264)'>
+<path d='M137.416 7.84543L40.0741 202.53' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
+</g>
+<g transform='translate(115.112 167.051)scale(.996264)'>
+<path d='M26.7805 92.0483L147.747 17.2868' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
+</g>
+<g transform='translate(115.112 167.051)scale(.996264)'>
+<path d='M29.2766 81.4746L92.9369 184.479' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.853187'/>
+</g>
+<g transform='translate(115.112 167.051)scale(.996264)'>
+<path d='M33.3154 88.0095L95.9824 119.343' fill='none' stroke='#000000' stroke-linecap='round' stroke-linejoin='round' stroke-miterlimit='10.0375' stroke-width='0.702625'/>
+</g>
+<use x='239.474924' y='209.602966' xlink:href='#g3-65'/>
+<use x='190.199943' y='309.609259' xlink:href='#g3-66'/>
+<use x='132.819295' y='256.799818' xlink:href='#g3-68'/>
+<use x='200.537839' y='293.791942' xlink:href='#g3-70'/>
+<use x='155.849281' y='294.302174' xlink:href='#g3-79'/>
 <g transform='translate(115.112 167.051)scale(.996264)'>
 <circle cx='58.9229' cy='113.617' fill='#000000' r='1.50562'/>
 </g>
